@@ -1,27 +1,49 @@
-# TÍTULO DO PROJETO
+# ORGANIZZE+
 
-`CURSO`
+Análise e Desenvolvimento de Sistemas
 
-`DISCIPLINA`
+Trabalho Interdisciplinar: Aplicações para Processos de Negócios
 
-`SEMESTRE`
+2° semestre
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O Organizze+ é uma aplicação web de gestão financeira desenvolvida com o objetivo de facilitar o controle de receitas e despesas, permitindo que o usuário organize suas movimentações financeiras de maneira simples e prática.
+
+O sistema oferece funcionalidades para cadastrar receitas, registrar despesas, gerenciar categorias, acompanhar o saldo financeiro e consultar relatórios.
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
+* Camila Victória de Barros
+* Carlos Gabriel Silva Costa
+* Hugo Ferreira Silva
+* Izadora Helena Pedrosa Soares Pereira
+* Maria Luiza Martins dos Santos
 
 ## Orientador
 
-* Nome completo do professor 1
+* Gleisson Albergaria Amaral
 
 ## Instruções de utilização
 
-Assim que a primeira versão do sistema estiver disponível, deverá complementar com as instruções de utilização. Descreva como instalar eventuais dependências e como executar a aplicação.
+### Requisitos
+
+* Node.js versão 18 ou superior.
+* NPM instalado.
+
+### Instalação
+
+* Faça o download ou clone o repositório.
+* Abra a pasta do projeto no Visual Studio Code.
+* Abra o terminal.
+* Execute os comandos:
+  npm install
+  npm start
+* Após iniciar o servidor, acesse pelo navegador:
+
+http://localhost:3000
+
+* Windows: também é possível iniciar a aplicação pelo arquivo INICIAR.bat, que instala as dependências quando necessário e inicia o sistema.
+
+* O banco de dados SQLite é armazenado na pasta database, no arquivo financeiro.db
 
 # Documentação
 
