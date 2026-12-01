@@ -61,7 +61,7 @@ http://localhost:3000
 
 # Código
 
-<li><a href="src/README.md"> Código Fonte</a></li>
+<li><a href="código-fonte/TrabalhoInterdiciplinar-main"> Código Fonte</a></li>
 
 # Apresentação
 
@@ -70,10 +70,6 @@ http://localhost:3000
 
 ## Histórico de versões
 
-* 0.1.1
-    * CHANGE: Atualização das documentações. Código permaneceu inalterado.
-* 0.1.0
-    * Implementação da funcionalidade X pertencente ao processo P.
-* 0.0.1
-    * Trabalhando na modelagem do processo de negócio.
-Teste
+1.2.0 — Atualização do sistema com classificação das despesas e registro de valores previstos e pagos.
+
+1.0.0 — Versão funcional do sistema de gestão financeira.
