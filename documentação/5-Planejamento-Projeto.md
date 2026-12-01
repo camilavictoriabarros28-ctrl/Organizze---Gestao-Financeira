@@ -1,60 +1,76 @@
-# 5. Planejamento do Projeto
+# 5. Gerenciamento do Projeto
 
-> Aqui será feito o gerenciamento das tarefas de implementação do projeto.
+## 5.1 Introdução
 
-## 5.1. Divisão de Papéis
+O gerenciamento do projeto Organizze+ teve como objetivo organizar o desenvolvimento da aplicação, acompanhar as etapas de construção do sistema e registrar as atividades realizadas.
 
-> Apresente a divisão de papéis entre os membros do grupo em cada sprint. O desejável é que, em cada sprint, o aluno assuma papéis diferentes na disciplina. Siga o modelo do exemplo abaixo:
+Embora o trabalho tenha sido proposto para ser desenvolvido em grupo, o desenvolvimento da aplicação foi realizado individualmente por Camila Victória de Barros, que realizou as responsabilidades técnicas e a execução das etapas necessárias para a construção do sistema.
 
-### Sprint 1
-- _Scrum master_: AlunaX
-- Protótipos: AlunoY
-- Testes: AlunoK
-- Documentação: AlunaZ
+## 5.2 Desenvolvimento do projeto
 
-### Sprint 2
-- _Scrum master_: AlunaY
-- Desenvolvedor _front-end_: AlunoX
-- Desenvolvedor _back-end_: AlunoK
-- Testes: AlunaZ
+A construção do Organizze+ foi realizada individualmente, desde a estruturação inicial até a implementação das funcionalidades.
 
-## 5.1. Quadro de tarefas
+As atividades desenvolvidas incluíram:
 
-> Apresente a divisão de tarefas entre os membros do grupo e o acompanhamento da execução, conforme exemplo abaixo.
+- Planejamento e organização da estrutura do sistema.
+- Desenvolvimento da interface utilizando HTML, CSS e JavaScript.
+- Programação do servidor utilizando Node.js e Express.
+- Criação e integração do banco de dados SQLite.
+- Desenvolvimento das funcionalidades de receitas e despesas.
+- Implementação do gerenciamento de categorias.
+- Desenvolvimento da classificação das despesas em Casa, Trabalho ou Ambos.
+- Implementação do registro de valores previstos e pagos.
+- Desenvolvimento do painel financeiro e dos relatórios.
+- Realização de testes e correções.
+- Organização dos arquivos e do repositório no GitHub.
 
-## Sprint 1
+## 5.3 Responsabilidade pelo desenvolvimento
 
-Atualizado em: 21/04/2024
+**Camila Victória de Barros**
 
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Introdução | 01/02/2024     | 07/02/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | Objetivos    | 03/02/2024     | 10/02/2024 | 📝    |                 |
-| AlunoY        | Histórias de usuário  | 01/01/2024     | 07/01/2005 | ⌛     |                 |
-| AlunoK        | Personas 1  |    01/01/2024        | 12/02/2005 | ❌    |       |
+Foi responsável pela execução individual do desenvolvimento do Organizze+, incluindo:
 
-## Sprint 2
+- Desenvolvimento completo da aplicação web.
+- Implementação das funcionalidades do sistema.
+- Estruturação e integração do banco de dados.
+- Desenvolvimento da interface e do servidor.
+- Testes de funcionamento.
+- Organização do código-fonte.
+- Atualização e organização da documentação.
 
-Atualizado em: 21/04/2024
+**Carlos Gabriel Silva Costa**
 
-| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
-| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Home-Page        | 01/02/2024     | 07/03/2024 | ✔️    | 05/01/2005      |
-| AlunaZ        | CSS Unificado    | 03/02/2024     | 10/03/2024 | 📝    |                 |
-| AlunoY        | Página de login  | 01/02/2024     | 07/03/2024 | ⌛     |                 |
-| AlunoK        | Script de login  |  01/01/2024    | 12/03/2024 | ❌    |       |
+De inicio ele tinha desenvolvido um projeto, mais seu nao atendeu aos requisitos da atividade, entao foi dsecartado seu projeto e pensado em outras possibilidades de ajudar
+
+## 5.4 Participação dos integrantes
+
+O grupo é composto por cinco integrantes:
+
+1. Camila Victória de Barros.
+2. Carlos Gabriel Silva Costa.
+3. Hugo Ferreira Silva.
+4. Izadora Pedrosa.
+5. Maria Luiza Santos.
+
+O projeto foi inicialmente proposto para realização em equipe, com cinco integrantes. Entretanto, durante a etapa de desenvolvimento, houve apenas a participação dos alunos Camila Victória de Barros e Carlos Gabriel Silva Costa na construção da aplicação.
+
+Dessa forma, as atividades de programação, implementação das funcionalidades e integração do sistema foram concentradas em uma única integrante, Camila Victória de Barros.
+
+## 5.5 Ferramentas utilizadas
+
+Durante o desenvolvimento foram utilizadas as seguintes ferramentas:
+
+- **Visual Studio Code:** edição e organização dos arquivos do projeto.
+- **GitHub:** armazenamento e compartilhamento do código-fonte.
+- **GitHub Projects:** organização e acompanhamento das atividades.
+- **Node.js e Express:** desenvolvimento do servidor.
+- **SQLite:** armazenamento das informações financeiras.
+
+## 5.6 Considerações finais
+
+O desenvolvimento do Organizze+ representou um trabalho de dedicação individual, envolvendo planejamento, programação, integração de tecnologias, organização de dados e implementação de funcionalidades.
 
 
-Legenda:
-- ✔️: terminado
-- 📝: em execução
-- ⌛: atrasado
-- ❌: não iniciado
 
-
-
-## Links Úteis
-> - [11 Passos Essenciais para Implantar Scrum no seu Projeto](https://mindmaster.com.br/scrum-11-passos/)
-> - [Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
 
 
