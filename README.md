@@ -1,6 +1,7 @@
 # ORGANIZZE+
 
 Análise e Desenvolvimento de Sistemas
+Sistemas de Informação
 
 Trabalho Interdisciplinar: Aplicações para Processos de Negócios
 
@@ -35,8 +36,8 @@ O sistema oferece funcionalidades para cadastrar receitas, registrar despesas, g
 * Abra a pasta do projeto no Visual Studio Code.
 * Abra o terminal.
 * Execute os comandos:
-  npm install
-  npm start
+  - npm install
+  - npm start
 * Após iniciar o servidor, acesse pelo navegador:
 
 http://localhost:3000
