@@ -2,4 +2,4 @@
 
 Vídeo demonstrando o funcionamento do sistema, caso seja um requisito da disciplina.
 
-[!VIDEO](./vídeo/VIDEO ORAGANIZZE.mp4)
+[!VIDEO](./documentação/vídeo/VIDEO ORGANIZZE.mp4)
