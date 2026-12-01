@@ -1,17 +1,21 @@
-## 7. Indicadores de desempenho
+# 7. Indicadores de desempenho
 
-_Apresente aqui os principais indicadores de desempenho e algumas metas para o processo. Atenção: as informações necessárias para gerar os indicadores devem estar contempladas no modelo relacional. Defina no mínimo 3 indicadores de desempenho._
+Os indicadores de desempenho ajudam o usuário a acompanhar suas despesas e organizar melhor seu dinheiro.
 
-_Usar o seguinte modelo:_
+| Indicador | Objetivo | Descrição | Fonte de dados | Fórmula |
+|---|---|---|---|---|
+| Despesas pagas | Saber quantas despesas já foram pagas. | Mostra a quantidade de despesas pagas e pendentes. | Cadastro de despesas. | (Despesas pagas ÷ Total de despesas) × 100 |
+| Valor previsto e valor pago | Comparar o valor planejado com o valor gasto. | Mostra se o usuário gastou mais ou menos do que planejou. | Cadastro de despesas. | Valor pago − Valor previsto |
+| Despesas por classificação | Saber onde o dinheiro está sendo gasto. | Mostra os gastos de Casa, Trabalho e Ambos. | Cadastro de despesas. | (Valor de cada classificação ÷ Total de despesas) × 100 |
 
-| **Indicador** | **Objetivos** | **Descrição** | **Fonte de dados** | **Fórmula de cálculo** |
-| ---           | ---           | ---           | ---             | ---             |
-| Percentual de reclamações | Avaliar quantitativamente as reclamações | Percentual de reclamações em relação ao total de atendimentos | Tabela Reclamações | número total de reclamações / número total de atendimentos |
-| Taxa de requisições atendidas | Melhorar a prestação de serviços medindo a porcentagem de requisições atendidas| Mede a % de requisições atendidas na semana | Tabela Solicitações | (número de requisições atendidas / número total de requisições) * 100 |
-| Taxa de entrega de material | Manter controle sobre os materiais que estão sendo entregues | Mede % de material entregue dentro do mês | Tabela Pedidos | (número de pedidos entregues / número total de pedidos) * 100 |
+**Observação:** Os dados dos indicadores são retirados das despesas cadastradas no sistema.
 
-_Obs.: todas as informações para gerar os indicadores devem estar no modelo relacional._
+## 7.1. Gráficos dos Indicadores de desempenho
 
-### 7.1. Gráficos dos Indicadores de desempenho
+Os gráficos ajudam o usuário a entender melhor suas despesas.
 
-_Apresente aqui os gráficos dos indicadores de desempenho._
+**Gráfico 1 – Despesas pagas e pendentes:** mostra quantas despesas já foram pagas e quantas ainda faltam pagar.
+
+**Gráfico 2 – Valor previsto e valor pago:** compara o valor que o usuário planejou gastar com o valor que realmente gastou.
+
+**Gráfico 3 – Despesas por classificação:** mostra como os gastos estão divididos entre Casa, Trabalho e Ambos.
