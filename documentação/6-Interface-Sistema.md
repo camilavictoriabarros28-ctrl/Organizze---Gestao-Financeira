@@ -58,7 +58,7 @@ O formulário permite informar os dados da despesa, sua classificação e os val
 
 As classificações disponíveis são Casa, Trabalho e Ambos.
 
-![Cadastro de Despesas](./imagem/CAD_DESPESAS.png)
+![Cadastro de Despesas](./imagem/CAD_DESPESAS_NOVO.png)
 
 ## 6.6 Tela de Categorias
 
