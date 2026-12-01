@@ -15,7 +15,7 @@
 
 ### Tela despesa e cadastro de despesas
 ![Tela despesas](img/TELA_DESPESAS.png)
-![Tela cadastro](../imagem/CAD_DESPESAS_NOVO.png)
+![Tela cadastro](img/CAD_DESPESAS_NOVO.png)
 
 
 ### Tela Categoria e relatorio
