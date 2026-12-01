@@ -3,7 +3,7 @@
 
 ## Slides
 
-![Slide1](./imagem/SLIDE1.jpg)
+![Slide1](../imagem/SLIDE1.jpg)
 ![Slide2](./imagem/SLIDE2.jpg)
 ![Slide3](./imagem/SLIDE3.jpg)
 ![Slide4](./imagem/SLIDE4.jpg)
