@@ -18,7 +18,7 @@ As atividades foram distribuídas da seguinte forma:
 - **Tarefa 4 – Desenvolvimento da aplicação:** realizado individualmente por Camila Victória de Barros.
 - **Tarefa 5 – Validação da solução:** realizada individualmente por Camila Victória de Barros.
 - **Slides da apresentação:** elaborados individualmente por Camila Victória de Barros.
-- **Documentação do GitHub (README):** elaborada e organizada individualmente por Camila Victória de Barros.
+- **Documentação do GitHub:** elaborada e organizada individualmente por Camila Victória de Barros.
 
 Durante a etapa de desenvolvimento da aplicação, Carlos Gabriel Silva Costa apresentou um modelo de site que havia desenvolvido anteriormente. Entretanto, a solução não atendia aos requisitos e às necessidades estabelecidas para o projeto, sendo necessário descartá-la e seguir com a implementação desenvolvida por Camila.
 
@@ -32,6 +32,7 @@ As demais atividades técnicas, incluindo programação, implementação das fun
 
 Foi responsável pela maior parte da execução do projeto, incluindo:
 
+- Participação na escolha do tema do projeto.
 - Identificação e análise dos processos de negócio.
 - Modelagem dos processos de negócio.
 - Desenvolvimento completo da aplicação web.
@@ -52,13 +53,27 @@ Foi responsável pela maior parte da execução do projeto, incluindo:
 
 **Izadora Pedrosa**
 
-- Participação na escolha do tema do projeto, atividade realizada individualmente.
+- Participação na escolha do tema do projeto.
+- Elaborou a primeira entrega do trabalho
+- Participação na apresentação realizada em sala de aula.
 
 **Carlos Gabriel Silva Costa**
 
+- Participação na escolha do tema do projeto.
 - Apresentação de um modelo inicial de site desenvolvido anteriormente, que foi analisado pelo grupo, mas não aproveitado por não atender aos requisitos da atividade.
+- Participação na apresentação realizada em sala de aula.
 
-## 5.4 Participação dos integrantes
+**Maria Luiza Santos**
+
+- Participação na escolha do tema do projeto.
+- Participação na apresentação realizada em sala de aula.
+
+**Hugo Ferreira Silva**
+
+- Participação na escolha do tema do projeto.
+- Participação na apresentação realizada em sala de aula.
+
+## 5.4 Integrantes
 
 O grupo foi inicialmente composto por cinco integrantes:
 
@@ -70,13 +85,7 @@ O grupo foi inicialmente composto por cinco integrantes:
 
 Embora o trabalho tenha sido planejado para uma realização coletiva, a participação dos integrantes não ocorreu de maneira equilibrada.
 
-Camila Victória de Barros assumiu a execução da maior parte das atividades, incluindo a identificação e modelagem dos processos de negócio, o desenvolvimento completo da aplicação, a validação da solução, a elaboração dos slides e a documentação do projeto.
-
-Izadora Pedrosa ficou responsável pela escolha inicial do tema. Carlos Gabriel Silva Costa apresentou uma tentativa de contribuição por meio de um modelo de site, que posteriormente precisou ser descartado por não atender aos requisitos estabelecidos.
-
-Durante o desenvolvimento, foram realizadas tentativas de comunicação e solicitações de colaboração no grupo, porém não houve retorno ou disponibilidade dos demais integrantes para assumir as atividades pendentes.
-
-Dessa forma, grande parte das responsabilidades que deveriam ser compartilhadas acabou ficando sob responsabilidade de uma única integrante, que precisou garantir a continuidade e a conclusão do projeto.
+Dessa forma, grande parte das responsabilidades que deveriam ser compartilhadas acabou ficando sob responsabilidade de uma única integrante Camila Victoria de Barros, que precisou garantir a continuidade e a conclusão do projeto.
 
 ## 5.5 Ferramentas utilizadas
 
