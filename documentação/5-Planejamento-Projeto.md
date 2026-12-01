@@ -4,38 +4,34 @@
 
 O gerenciamento do projeto Organize+ teve como objetivo organizar as etapas de desenvolvimento da aplicação, acompanhar a execução das atividades, registrar as responsabilidades dos integrantes e documentar o andamento do trabalho.
 
-O projeto foi inicialmente proposto para ser desenvolvido em equipe, com cinco integrantes. Entretanto, ao longo de sua execução, houve uma concentração significativa das atividades em uma única integrante, Camila Victória de Barros, que assumiu praticamente todas as etapas do projeto, desde a identificação e modelagem dos processos de negócio até o desenvolvimento da aplicação, sua validação e a elaboração da documentação e dos slides da apresentação.
+O projeto foi desenvolvido por uma equipe de cinco integrantes, que participaram das diferentes etapas, desde a escolha do tema e identificação dos processos de negócio até o desenvolvimento da aplicação, validação da solução e preparação da apresentação.
 
-Essa situação ocorreu devido à ausência de participação e colaboração dos demais integrantes na maior parte das atividades, fazendo com que Camila assumisse responsabilidades que inicialmente seriam compartilhadas pelo grupo.
+Ao longo do desenvolvimento, as atividades foram distribuídas de acordo com as contribuições e responsabilidades de cada integrante, buscando garantir a organização e a conclusão do projeto.
 
 ## 5.2 Desenvolvimento do projeto
 
 As atividades foram distribuídas da seguinte forma:
 
-- **Tarefa 1 – Escolha do tema:** realizada individualmente por Izadora Pedrosa.
-- **Tarefa 2 – Identificação dos processos de negócio:** realizada individualmente por Camila Victória de Barros.
-- **Tarefa 3 – Modelagem dos processos de negócio:** realizada individualmente por Camila Victória de Barros.
-- **Tarefa 4 – Desenvolvimento da aplicação:** realizado individualmente por Camila Victória de Barros.
-- **Tarefa 5 – Validação da solução:** realizada individualmente por Camila Victória de Barros.
-- **Slides da apresentação:** elaborados individualmente por Camila Victória de Barros.
-- **Documentação do GitHub:** elaborada e organizada individualmente por Camila Victória de Barros.
+- **Tarefa 1 – Escolha do tema:** realizada por Izadora Helena Pedrosa Soares Pereira E Hugo Ferreira Silva, com participação dos demais integrantes na definição da proposta.
+- **Tarefa 2 – Identificação dos processos de negócio:** realizada por Camila Victória de Barros e Maria Luiza Martins dos Santos.
+- **Tarefa 3 – Modelagem dos processos de negócio:** realizada por Camila Victória de Barros.
+- **Tarefa 4 – Desenvolvimento da aplicação:** desenvolvido por Camila Victória de Barros e Carlos Gabriel Silva Costa.
+- **Tarefa 5 – Validação da solução:** realizada por Camila Victória de Barros.
+- **Slides da apresentação:** elaborados por Camila Victória de Barros e Maria Luiza Martins dos Santos.
+- **Documentação do GitHub:** elaborada e organizada por Camila Victória de Barros.
 
-Durante a etapa de desenvolvimento da aplicação, Carlos Gabriel Silva Costa apresentou um modelo de site que havia desenvolvido anteriormente. Entretanto, a solução não atendia aos requisitos e às necessidades estabelecidas para o projeto, sendo necessário descartá-la e seguir com a implementação desenvolvida por Camila.
+Durante a etapa de desenvolvimento da aplicação, Carlos Gabriel Silva Costa apresentou um modelo inicial de site desenvolvido anteriormente, que foi analisado pela equipe. Entretanto, a solução não atendia completamente aos requisitos e às necessidades estabelecidas para o projeto, sendo necessário seguir com outra implementação.
 
-Apesar de o modelo apresentado não ter sido aproveitado, é importante reconhecer que Carlos demonstrou iniciativa e interesse ao apresentar uma tentativa de contribuição para o desenvolvimento.
-
-As demais atividades técnicas, incluindo programação, implementação das funcionalidades, integração do banco de dados, testes e correções, ficaram sob responsabilidade de Camila.
+A equipe também participou da definição da proposta e da preparação da apresentação, contribuindo para a organização e conclusão do trabalho.
 
 ## 5.3 Responsabilidades pelo desenvolvimento
 
 **Camila Victória de Barros**
 
-Foi responsável pela maior parte da execução do projeto, incluindo:
-
-- Participação na escolha do tema do projeto.
+- Participação na escolha e definição do tema do projeto.
 - Identificação e análise dos processos de negócio.
 - Modelagem dos processos de negócio.
-- Desenvolvimento completo da aplicação web.
+- Desenvolvimento da aplicação web.
 - Implementação das funcionalidades do sistema.
 - Desenvolvimento da interface utilizando HTML, CSS e JavaScript.
 - Programação do servidor utilizando Node.js e Express.
@@ -51,26 +47,31 @@ Foi responsável pela maior parte da execução do projeto, incluindo:
 - Elaboração dos slides da apresentação.
 - Produção e atualização da documentação do projeto.
 
-**Izadora Pedrosa**
+**Maria Luiza Martins dos Santos**
 
 - Participação na escolha do tema do projeto.
-- Elaborou a primeira entrega do trabalho
+- Participação na identificação dos processos de negócio.
+- Colaboração na elaboração dos processos 1 e 2.
+- Participação na elaboração dos slides da apresentação.
+- Participação na apresentação realizada em sala de aula.
+
+**Izadora Helena Pedrosa Soares Pereira**
+
+- Participação na escolha do tema do projeto.
+- Elaboração da primeira entrega do trabalho.
 - Participação na apresentação realizada em sala de aula.
 
 **Carlos Gabriel Silva Costa**
 
 - Participação na escolha do tema do projeto.
-- Apresentação de um modelo inicial de site desenvolvido anteriormente, que foi analisado pelo grupo, mas não aproveitado por não atender aos requisitos da atividade.
-- Participação na apresentação realizada em sala de aula.
-
-**Maria Luiza Santos**
-
-- Participação na escolha do tema do projeto.
+- Apresentação de um modelo inicial de site desenvolvido anteriormente, que foi analisado pela equipe, mas não aproveitado por não atender aos requisitos da atividade.
+- Participação no desenvolvimento do site.
 - Participação na apresentação realizada em sala de aula.
 
 **Hugo Ferreira Silva**
 
 - Participação na escolha do tema do projeto.
+- Elaboração da primeira entrega do trabalho
 - Participação na apresentação realizada em sala de aula.
 
 ## 5.4 Integrantes
@@ -80,12 +81,12 @@ O grupo foi inicialmente composto por cinco integrantes:
 1. Camila Victória de Barros.
 2. Carlos Gabriel Silva Costa.
 3. Hugo Ferreira Silva.
-4. Izadora Pedrosa.
-5. Maria Luiza Santos.
+4. Izadora Helena Pedrosa Soares Pereira.
+5. Maria Luiza Martins dos Santos.
 
-Embora o trabalho tenha sido planejado para uma realização coletiva, a participação dos integrantes não ocorreu de maneira equilibrada.
+Cada integrante teve suas respectivas responsabilidades e contribuições durante o desenvolvimento do projeto. As atividades envolveram planejamento, identificação dos processos de negócio, desenvolvimento da aplicação, documentação e preparação da apresentação.
 
-Dessa forma, grande parte das responsabilidades que deveriam ser compartilhadas acabou ficando sob responsabilidade de uma única integrante Camila Victoria de Barros, que precisou garantir a continuidade e a conclusão do projeto.
+A organização das responsabilidades permitiu registrar a participação de cada integrante e identificar as contribuições realizadas nas diferentes etapas do trabalho.
 
 ## 5.5 Ferramentas utilizadas
 
@@ -97,5 +98,3 @@ Durante o planejamento, desenvolvimento e organização do projeto, foram utiliz
 - **HTML, CSS e JavaScript:** desenvolvimento da interface da aplicação.
 - **Node.js e Express:** desenvolvimento do servidor e das funcionalidades do sistema.
 - **SQLite:** armazenamento e gerenciamento dos dados da aplicação.
-
-
