@@ -18,4 +18,4 @@
 
 ## Vídeo
 
-![Video](../vídeo/VIDEO ORGANIZZE.mp4)
+[▶️ Assistir ao vídeo do Organizze+](../vídeo/VIDEO%20ORGANIZZE.mp4)
