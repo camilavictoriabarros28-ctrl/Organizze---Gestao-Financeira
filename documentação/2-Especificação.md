@@ -1,91 +1,121 @@
-# Especificações do Projeto
+# 2. Especificação do Projeto
 
-<span style="color:red">Pré-requisitos: <a href="01-Documentação de Contexto.md"> Documentação de Contexto</a></span>
+## 2.1 Descrição do Sistema
 
-Definição do problema e ideia de solução a partir da perspectiva do usuário. É composta pela definição do  diagrama de personas, histórias de usuários, requisitos funcionais e não funcionais além das restrições do projeto.
+O Organizze+ é uma aplicação web de gestão financeira desenvolvida para auxiliar no controle financeiro de um espaço de estética.
+O sistema permite registrar receitas e despesas, organizar categorias, acompanhar movimentações financeiras e consultar relatórios, facilitando a visualização da situação financeira do estabelecimento.
 
-Apresente uma visão geral do que será abordado nesta parte do documento, enumerando as técnicas e/ou ferramentas utilizadas para realizar a especificações do projeto
+## 2.2 Personas
 
-## Personas
+As personas são representações fictícias dos possíveis usuários do sistema Organizze+. Elas foram elaboradas para identificar necessidades, objetivos e dificuldades que o sistema busca atender, considerando o controle financeiro de um pequeno estabelecimento.
 
-Pedro Paulo tem 26 anos, é arquiteto recém-formado e autônomo. Pensa em se desenvolver profissionalmente através de um mestrado fora do país, pois adora viajar, é solteiro e sempre quis fazer um intercâmbio. Está buscando uma agência que o ajude a encontrar universidades na Europa que aceitem alunos estrangeiros.
+### Persona – Mariana Oliveira (Proprietária de um estabelecimento)
 
-Enumere e detalhe as personas da sua solução. Para tanto, baseie-se tanto nos documentos disponibilizados na disciplina e/ou nos seguintes links:
+* Idade: 35 anos
+* Profissão: Proprietária de um espaço de estética e beleza
+* Conhecimento em tecnologia: Básico a intermediário
 
-> **Links Úteis**:
-> - [Rock Content](https://rockcontent.com/blog/personas/)
-> - [Hotmart](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Persona x Público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [Mapa de Empatia](https://resultadosdigitais.com.br/blog/mapa-da-empatia/)
-> - [Mapa de Stalkeholders](https://www.racecomunicacao.com.br/blog/como-fazer-o-mapeamento-de-stakeholders/)
->
-Lembre-se que você deve ser enumerar e descrever precisamente e personalizada todos os clientes ideais que sua solução almeja.
+Perfil: Mariana é proprietária de um pequeno espaço de estética. Ela é responsável por administrar o estabelecimento, acompanhar os recebimentos dos serviços prestados e controlar as despesas, como aluguel, água, energia, internet e compra de materiais.
 
-## Histórias de Usuários
+Objetivos:
 
-Com base na análise das personas forma identificadas as seguintes histórias de usuários:
+* Ter maior controle sobre as receitas e despesas do estabelecimento.
+* Acompanhar o saldo financeiro mensal.
+* Identificar quanto foi recebido e quanto foi gasto.
+* Consultar relatórios para auxiliar nas decisões financeiras.
 
-|EU COMO... `PERSONA`| QUERO/PRECISO ... `FUNCIONALIDADE` |PARA ... `MOTIVO/VALOR`                 |
-|--------------------|------------------------------------|----------------------------------------|
-|Usuário do sistema  | Registrar minhas tarefas           | Não esquecer de fazê-las               |
-|Administrador       | Alterar permissões                 | Permitir que possam administrar contas |
+Dificuldades:
 
-Apresente aqui as histórias de usuário que são relevantes para o projeto de sua solução. As Histórias de Usuário consistem em uma ferramenta poderosa para a compreensão e elicitação dos requisitos funcionais e não funcionais da sua aplicação. Se possível, agrupe as histórias de usuário por contexto, para facilitar consultas recorrentes à essa parte do documento.
+* Dificuldade para organizar as movimentações financeiras em anotações separadas.
+* Falta de clareza sobre os valores realmente pagos.
+* Dificuldade para visualizar o resultado financeiro do mês.
 
-> **Links Úteis**:
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (User Stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
-> - [User Stories: requisitos que humanos entendem](https://www.luiztools.com.br/post/user-stories-descricao-de-requisitos-que-humanos-entendem/)
-> - [Histórias de Usuários: mais exemplos](https://www.reqview.com/doc/user-stories-example.html)
-> - [9 Common User Story Mistakes](https://airfocus.com/blog/user-story-mistakes/)
+Como o Organizze+ irá ajudar:
+O sistema permite cadastrar receitas e despesas, acompanhar os valores na visão geral e consultar relatórios financeiros, facilitando o acompanhamento da situação financeira do estabelecimento.
 
+## 2.3 Requisitos Funcionais
 
+Os requisitos funcionais representam as funcionalidades que o sistema oferece aos usuários.
 
-## Requisitos
+- **RF01:** Permitir o cadastro de usuários.
+- **RF02:** Permitir o acesso ao sistema por meio de login.
+- **RF03:** Permitir o cadastro de receitas.
+- **RF04:** Permitir a edição e exclusão de receitas.
+- **RF05:** Permitir o cadastro de despesas.
+- **RF06:** Permitir a edição e exclusão de despesas.
+- **RF07:** Permitir o gerenciamento de categorias de receitas e despesas.
+- **RF08:** Permitir a classificação das despesas como Casa, Trabalho ou Ambos.
+- **RF09:** Permitir o registro de valores previstos e valores pagos das despesas.
+- **RF10:** Apresentar um painel com resumo financeiro.
+- **RF11:** Permitir a consulta das movimentações financeiras.
+- **RF12:** Permitir a aplicação de filtros por descrição e período.
+- **RF13:** Gerar relatórios financeiros por período.
+- **RF14:** Permitir a impressão dos relatórios.
 
-As tabelas que se seguem apresentam os requisitos funcionais e não funcionais que detalham o escopo do projeto. Para determinar a prioridade de requisitos, aplicar uma técnica de priorização de requisitos e detalhar como a técnica foi aplicada.
+## 2.4 Requisitos Não Funcionais
 
-### Requisitos Funcionais
+- **RNF01:** O sistema deve possuir interface web de fácil utilização.
+- **RNF02:** A aplicação deve utilizar banco de dados SQLite para armazenar as informações.
+- **RNF03:** O sistema deve utilizar autenticação para controlar o acesso dos usuários.
+- **RNF04:** A aplicação deve funcionar em navegadores web modernos.
+- **RNF05:** O sistema deve apresentar informações financeiras de forma organizada.
+- **RNF06:** A aplicação deve utilizar tecnologias que permitam sua execução em ambiente local.
 
-|ID    | Descrição do Requisito  | Prioridade |
-|------|-----------------------------------------|----|
-|RF-001| Permitir que o usuário cadastre tarefas | ALTA | 
-|RF-002| Emitir um relatório de tarefas no mês   | MÉDIA |
+## 2.5 Regras de Negócio
 
-### Requisitos não Funcionais
+- **RN01:** Toda movimentação financeira deve possuir descrição, valor, data e categoria.
+- **RN02:** As movimentações devem ser identificadas como receita ou despesa.
+- **RN03:** As despesas devem possuir uma classificação: Casa, Trabalho ou Ambos.
+- **RN04:** As despesas devem permitir o registro separado do valor previsto e do valor pago.
+- **RN05:** Uma despesa pode ser cadastrada com valor pago igual a zero, indicando que ainda não foi paga.
+- **RN06:** Os totais financeiros de despesas devem considerar o valor efetivamente pago.
+- **RN07:** As categorias devem ser identificadas de acordo com seu tipo: receita ou despesa.
 
-|ID     | Descrição do Requisito  |Prioridade |
-|-------|-------------------------|----|
-|RNF-001| O sistema deve ser responsivo para rodar em um dispositivos móvel | MÉDIA | 
-|RNF-002| Deve processar requisições do usuário em no máximo 3s |  BAIXA | 
+## 2.6 Tecnologias Utilizadas
 
-Com base nas Histórias de Usuário, enumere os requisitos da sua solução. Classifique esses requisitos em dois grupos:
+O desenvolvimento do Organizze+ utiliza as seguintes tecnologias:
 
-- [Requisitos Funcionais
- (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
- correspondem a uma funcionalidade que deve estar presente na
-  plataforma (ex: cadastro de usuário).
-- [Requisitos Não Funcionais
-  (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
-  correspondem a uma característica técnica, seja de usabilidade,
-  desempenho, confiabilidade, segurança ou outro (ex: suporte a
-  dispositivos iOS e Android).
-Lembre-se que cada requisito deve corresponder à uma e somente uma
-característica alvo da sua solução. Além disso, certifique-se de que
-todos os aspectos capturados nas Histórias de Usuário foram cobertos.
+- **HTML5:** estrutura das páginas da aplicação.
+- **CSS3:** estilização e organização visual da interface.
+- **JavaScript:** implementação das funcionalidades e interações.
+- **Node.js:** ambiente de execução do servidor.
+- **Express:** gerenciamento das rotas e requisições da aplicação.
+- **SQLite:** banco de dados utilizado para armazenar as informações.
+- **sql.js:** biblioteca utilizada para trabalhar com o banco SQLite.
 
-## Restrições
+## 2.7 Estrutura do Sistema
 
-O projeto está restrito pelos itens apresentados na tabela a seguir.
+O sistema é organizado em diferentes áreas:
 
-|ID| Restrição                                             |
-|--|-------------------------------------------------------|
-|01| O projeto deverá ser entregue até o final do semestre |
-|02| Não pode ser desenvolvido um módulo de backend        |
+### Login
+Permite que o usuário acesse sua conta para utilizar a aplicação.
 
-Enumere as restrições à sua solução. Lembre-se de que as restrições geralmente limitam a solução candidata.
+### Painel Principal
+Apresenta um resumo financeiro com receitas, despesas, saldo e quantidade de movimentações, além de gráficos e informações por categoria.
 
-> **Links Úteis**:
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
+### Receitas
+Permite cadastrar, consultar, editar e excluir receitas, registrando informações como descrição, cliente, categoria, data, forma de pagamento e valor.
+
+### Despesas
+Permite cadastrar, consultar, editar e excluir despesas, incluindo classificação, categoria, data, forma de pagamento, valor previsto e valor pago.
+
+### Categorias
+Permite cadastrar e organizar categorias utilizadas para classificar receitas e despesas.
+
+### Relatórios
+Permite consultar informações financeiras por período, visualizar totais por categoria e imprimir relatórios.
+
+## 2.8 Banco de Dados
+
+O sistema utiliza o banco de dados SQLite, armazenado no arquivo `financeiro.db`.
+
+As principais tabelas são:
+
+- **users:** armazena os dados dos usuários.
+- **categories:** armazena as categorias de receitas e despesas.
+- **transactions:** armazena as movimentações financeiras, incluindo receitas e despesas.
+
+## 2.9 Considerações Finais
+
+A especificação do Organizze+ apresenta as principais funcionalidades, regras de negócio e tecnologias utilizadas no desenvolvimento da aplicação, servindo como referência para compreender o funcionamento do sistema.
+
