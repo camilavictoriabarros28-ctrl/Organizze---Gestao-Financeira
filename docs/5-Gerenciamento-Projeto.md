@@ -1,122 +1,63 @@
-
 # 5. Gerenciamento do Projeto
 
 ## 5.1 Introdução
 
-O gerenciamento do projeto Organizze+ tem como objetivo organizar as atividades, distribuir as responsabilidades e acompanhar o desenvolvimento do sistema.
+O gerenciamento do projeto Organizze+ teve como objetivo organizar o desenvolvimento da aplicação, acompanhar as etapas de construção do sistema e registrar as atividades realizadas.
 
-O projeto foi desenvolvido em equipe, sendo dividido em diferentes áreas de atuação para facilitar a organização e a execução das atividades.
+Embora o trabalho tenha sido proposto para ser desenvolvido em grupo, o desenvolvimento da aplicação foi realizado individualmente por Camila Victória de Barros, que realizou as responsabilidades técnicas e a execução das etapas necessárias para a construção do sistema.
 
-## 5.2 Ferramentas utilizadas
+## 5.2 Desenvolvimento do projeto
 
-Para o desenvolvimento e gerenciamento do projeto foram utilizadas:
+A construção do Organizze+ foi realizada individualmente, desde a estruturação inicial até a implementação das funcionalidades.
 
-- GitHub: armazenamento e compartilhamento do código-fonte.
-- GitHub Projects: organização e acompanhamento das tarefas.
-- Visual Studio Code: ambiente utilizado para edição dos arquivos.
-- Git: controle de versão e registro das alterações realizadas.
+As atividades desenvolvidas incluíram:
 
-## 5.3 Integrantes e responsabilidades
+- Planejamento e organização da estrutura do sistema.
+- Desenvolvimento da interface utilizando HTML, CSS e JavaScript.
+- Programação do servidor utilizando Node.js e Express.
+- Criação e integração do banco de dados SQLite.
+- Desenvolvimento das funcionalidades de receitas e despesas.
+- Implementação do gerenciamento de categorias.
+- Desenvolvimento da classificação das despesas em Casa, Trabalho ou Ambos.
+- Implementação do registro de valores previstos e pagos.
+- Desenvolvimento do painel financeiro e dos relatórios.
+- Realização de testes e correções.
+- Organização dos arquivos e do repositório no GitHub.
 
-O grupo é composto por cinco integrantes, com as seguintes responsabilidades:
+## 5.3 Responsabilidade pelo desenvolvimento
 
-### 1. Camila Victória de Barros — Integração e gerenciamento do projeto
+**Camila Victória de Barros**
 
-Responsável pela organização geral do projeto e integração das diferentes partes do sistema.
+Foi responsável pela execução individual do desenvolvimento do Organizze+, incluindo:
 
-Atividades:
-- Acompanhar o desenvolvimento geral da aplicação.
-- Organizar as atividades dos integrantes.
-- Acompanhar as alterações realizadas no GitHub.
-- Auxiliar na integração dos módulos do sistema.
-- Organizar o repositório e acompanhar a entrega final.
-- Criar as apresentações feitas em sala de aula.
+- Desenvolvimento completo da aplicação web.
+- Implementação das funcionalidades do sistema.
+- Estruturação e integração do banco de dados.
+- Desenvolvimento da interface e do servidor.
+- Testes de funcionamento.
+- Organização do código-fonte.
+- Atualização e organização da documentação.
 
-### 2. Carlos — Desenvolvimento da interface visual
+## 5.4 Participação dos integrantes
 
-Responsável pela estrutura e apresentação visual das páginas da aplicação.
+O projeto foi inicialmente proposto para realização em equipe, com cinco integrantes. Entretanto, durante a etapa de desenvolvimento, não houve participação efetiva dos demais integrantes na construção da aplicação.
 
-Atividades:
-- Desenvolvimento da estrutura das páginas utilizando HTML5.
-- Estilização das telas utilizando CSS3.
-- Organização dos elementos visuais.
-- Desenvolvimento da interface de login.
-- Organização visual das telas de receitas, despesas, categorias e relatórios.
+Dessa forma, as atividades de programação, implementação das funcionalidades e integração do sistema foram concentradas em uma única integrante, Camila Victória de Barros.
 
-### 3. Hugo Ferreira Silva — Servidor e banco de dados
+## 5.5 Ferramentas utilizadas
 
-Responsável pela parte de processamento das informações e armazenamento dos dados.
+Durante o desenvolvimento foram utilizadas as seguintes ferramentas:
 
-Atividades:
-- Desenvolvimento do servidor utilizando Node.js e Express.
-- Implementação das rotas da aplicação.
-- Estruturação e gerenciamento do banco de dados SQLite.
-- Implementação das operações de cadastro, consulta, edição e exclusão.
-- Desenvolvimento dos recursos de autenticação dos usuários.
+- **Visual Studio Code:** edição e organização dos arquivos do projeto.
+- **GitHub:** armazenamento e compartilhamento do código-fonte.
+- **GitHub Projects:** organização e acompanhamento das atividades.
+- **Node.js e Express:** desenvolvimento do servidor.
+- **SQLite:** armazenamento das informações financeiras.
 
-### 4. Izadora Pedrosa — Gerenciamento das movimentações financeiras
+## 5.6 Considerações finais
 
-Responsável pelas funcionalidades relacionadas ao gerenciamento de receitas, despesas e categorias.
+O desenvolvimento do Organizze+ representou um trabalho de dedicação individual, envolvendo planejamento, programação, integração de tecnologias, organização de dados e implementação de funcionalidades.
 
-Atividades:
-- Implementação das funcionalidades de cadastro de receitas.
-- Implementação das funcionalidades de cadastro de despesas.
-- Desenvolvimento das operações de edição e exclusão das movimentações.
-- Organização e gerenciamento das categorias financeiras.
-- Implementação da classificação das despesas em Casa, Trabalho ou Ambos.
-- Implementação do controle de valores previstos e pagos.
+Apesar da proposta inicial de desenvolvimento em grupo, a aplicação foi construída integralmente por Camila Victória de Barros, que assumiu as responsabilidades necessárias para concluir o sistema.
 
-### 5. Maria Luiza Santos — Painel financeiro, relatórios e documentação
-
-Responsável pelas funcionalidades de visualização das informações financeiras e organização dos materiais do projeto.
-
-Atividades:
-- Desenvolvimento do painel principal.
-- Organização das informações financeiras e indicadores.
-- Implementação dos gráficos de receitas e despesas.
-- Desenvolvimento dos relatórios financeiros.
-- Organização das imagens e registros do sistema.
-- Elaboração e revisão da documentação do projeto.
-
-## 5.4 Organização das atividades
-
-As atividades são organizadas de maneira individual, sendo cada tarefa atribuída a apenas um integrante.
-
-O acompanhamento é realizado por meio do GitHub Projects, utilizando os seguintes status:
-
-- Todo: tarefas que ainda serão realizadas.
-- In Progress: tarefas em andamento.
-- Done: tarefas concluídas.
-
-Cada tarefa deve possuir um título, uma descrição, um responsável e uma semana de realização.
-
-## 5.5 Planejamento das atividades
-
-### Semana 1 — Organização e documentação
-
-- Camila: organização do repositório, acompanhamento das atividades e estrutura visual.
-- Carlos: conferência da estrutura visual das telas.
-- Hugo: conferência do servidor e do banco de dados.
-- Izadora: revisão das funcionalidades de receitas e despesas.
-- Maria Luiza: organização da documentação e das imagens.
-
-### Semana 2 — Preparação da apresentação final
-
-- Camila: conferência geral do projeto e organização da apresentação.
-- Carlos: preparação das demonstrações da interface.
-- Hugo: preparação da demonstração do banco de dados.
-- Izadora: demonstração das funcionalidades financeiras.
-- Maria Luiza: preparação dos relatórios e materiais explicativos.
-
-As atividades devem ser cadastradas individualmente no GitHub Projects, com um único responsável por tarefa.
-
-## 5.6 Controle de versão
-
-O GitHub é utilizado para armazenar os arquivos do sistema e acompanhar as alterações realizadas durante o desenvolvimento.
-
-O repositório permite que os integrantes compartilhem os arquivos, acompanhem as atualizações e mantenham o histórico de alterações do projeto.
-
-## 5.7 Considerações finais
-
-A divisão das responsabilidades permite organizar o trabalho da equipe, facilitar o acompanhamento das atividades e garantir que todas as áreas do Organizze+ sejam consideradas na preparação da entrega final.
-
+A experiência proporcionou a aplicação prática dos conhecimentos adquiridos durante o curso e o desenvolvimento de habilidades relacionadas à criação de aplicações web e gerenciamento de projetos.
