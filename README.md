@@ -1,7 +1,7 @@
 # ORGANIZZE+
 
-Análise e Desenvolvimento de Sistemas
-Sistemas de Informação
+* Análise e Desenvolvimento de Sistemas
+* Sistemas de Informação
 
 Trabalho Interdisciplinar: Aplicações para Processos de Negócios
 
