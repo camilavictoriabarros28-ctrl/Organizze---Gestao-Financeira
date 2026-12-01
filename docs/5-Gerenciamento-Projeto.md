@@ -40,6 +40,14 @@ Foi responsável pela execução individual do desenvolvimento do Organizze+, in
 
 ## 5.4 Participação dos integrantes
 
+O grupo é composto por cinco integrantes:
+
+1. Camila Victória de Barros.
+2. Carlos Gabriel Silva Costa.
+3. Hugo Ferreira Silva.
+4. Izadora Pedrosa.
+5. Maria Luiza Santos.
+
 O projeto foi inicialmente proposto para realização em equipe, com cinco integrantes. Entretanto, durante a etapa de desenvolvimento, não houve participação efetiva dos demais integrantes na construção da aplicação.
 
 Dessa forma, as atividades de programação, implementação das funcionalidades e integração do sistema foram concentradas em uma única integrante, Camila Victória de Barros.
