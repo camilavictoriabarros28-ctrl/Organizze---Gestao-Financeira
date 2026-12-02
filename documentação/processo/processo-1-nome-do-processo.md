@@ -25,13 +25,13 @@ O modelo BPMN foi dividido em duas representações:
 
 O primeiro modelo apresenta como o controle das receitas é realizado atualmente. A proprietária agenda os atendimentos pelo WhatsApp ou caderno, realiza o serviço, recebe o pagamento e anota os valores manualmente. Quando o pagamento é feito por Pix ou cartão, precisa consultar o extrato bancário. No final do mês, soma todos os valores manualmente, o que resulta em um controle financeiro impreciso e sem histórico organizado.
 
-![Processo 1 - Receitas AS-IS](./imagem/BPMN_Processo1_Receitas_AS-IS.png)
+![Processo 1-ASIS](../imagem/BPMN_Processo1_Receitas_AS-IS.png)
 
 **Processo proposto (TO-BE):**
 
 O segundo modelo apresenta a melhoria do processo com a utilização de um aplicativo. Após realizar o serviço e receber o pagamento, a proprietária registra a receita no sistema, informando o serviço, o valor e a forma de pagamento. Em seguida, a aplicação valida e armazena a movimentação, atualiza automaticamente o saldo e os relatórios. Por fim, a proprietária consulta o painel de receitas, tendo acesso a informações organizadas e a um histórico financeiro.
 
-![Processo 1 - Receitas TO-BE](./imagem/BPMN_Processo1_Receitas_TO-BE.png)
+![Processo 1-TOBE](../imagem/BPMN_Processo1_Receitas_TO-BE.png)
 
 ##### 3.3.1.2 Detalhamento das atividades do usuário (user tasks)
 
