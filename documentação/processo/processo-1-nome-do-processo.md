@@ -1,73 +1,112 @@
-## 3.3 Modelagem dos processos de negócio (BPMN)
+### 3.3.1 Processo 1 – Controle e Registro de Receitas
 
-### 3.3.1 Processo 1 – Gerenciamento de Receitas
+O processo de Controle e Registro de Receitas tem como objetivo organizar e acompanhar os valores recebidos pelos serviços prestados pela proprietária. Atualmente, esse processo acontece de maneira manual, com os atendimentos sendo agendados pelo WhatsApp ou anotados em um caderno. Após realizar o serviço, a proprietária recebe o pagamento em dinheiro, Pix ou cartão e registra o valor em um caderno ou na memória.
 
-O processo de gerenciamento de receitas acontece no espaço de estética, a partir do atendimento prestado a uma cliente, e tem como objetivo registrar no Organizze+ os valores recebidos pelos serviços realizados.
+Quando o pagamento é realizado por Pix ou cartão, a proprietária precisa consultar manualmente o extrato bancário para conferir os valores recebidos. No final do mês, todas as receitas são somadas manualmente, o que pode causar erros, perda de informações e dificuldade para acompanhar o histórico financeiro.
 
-**Participantes:**
+No processo proposto, será utilizado um aplicativo para facilitar o registro e o controle das receitas. A proprietária continuará realizando os atendimentos e recebendo os pagamentos normalmente, porém registrará cada receita diretamente no aplicativo, informando o serviço realizado, o valor recebido e a forma de pagamento. O sistema ficará responsável por validar e armazenar as movimentações, atualizar automaticamente o saldo e gerar relatórios financeiros.
 
-- **Cliente:** solicita o atendimento e efetua o pagamento.
-- **Proprietária:** agenda e realiza o atendimento, registra a receita no sistema e consulta o painel de receitas.
-- **Aplicação (Organizze+):** valida e armazena a movimentação e atualiza saldo e relatórios automaticamente.
+O processo conta com a participação de três envolvidos: o cliente, responsável por solicitar o atendimento e efetuar o pagamento; a proprietária, responsável por agendar os atendimentos, realizar os serviços e registrar as receitas; e a aplicação, responsável por armazenar as informações, atualizar os valores e disponibilizar o painel de receitas.
 
-**Início:** a cliente solicita um atendimento.
+O processo começa quando o cliente solicita um atendimento e termina quando a proprietária consulta o painel de receitas, tendo todas as movimentações registradas e organizadas em um histórico financeiro.
 
-**Fim:** receita controlada e com histórico disponível para consulta.
+**Principais produtos do processo:**
+- Atendimentos agendados.
+- Serviços realizados e pagamentos recebidos.
+- Receitas registradas no aplicativo.
+- Saldo financeiro atualizado automaticamente.
+- Relatórios e histórico de receitas.
 
-**Tarefas:** agendar o atendimento, realizar o serviço, efetuar o pagamento, registrar a receita no app (serviço, valor e forma de pagamento), validar e armazenar a movimentação, atualizar saldo e relatórios e consultar o painel de receitas.
+##### 3.3.1.1 Modelagem BPMN
 
-**Produtos do processo:** receita registrada no banco de dados, saldo atualizado e relatórios financeiros atualizados.
+O modelo BPMN foi dividido em duas representações:
 
-No cenário **AS-IS**, os recebimentos eram anotados de forma separada, sem integração com saldo ou relatórios, o que dificultava saber o quanto havia sido recebido. No cenário **TO-BE**, as atividades destacadas em verde passam a ser realizadas no Organizze+, tornando o controle automático e o histórico consultável.
+**Processo atual (AS-IS):**
 
-#### 3.3.1.1 Modelagem BPMN
-
-**AS-IS**
+O primeiro modelo apresenta como o controle das receitas é realizado atualmente. A proprietária agenda os atendimentos pelo WhatsApp ou caderno, realiza o serviço, recebe o pagamento e anota os valores manualmente. Quando o pagamento é feito por Pix ou cartão, precisa consultar o extrato bancário. No final do mês, soma todos os valores manualmente, o que resulta em um controle financeiro impreciso e sem histórico organizado.
 
 ![Processo 1 - Receitas AS-IS](./imagem/BPMN_Processo1_Receitas_AS-IS.png)
 
-**TO-BE**
+**Processo proposto (TO-BE):**
+
+O segundo modelo apresenta a melhoria do processo com a utilização de um aplicativo. Após realizar o serviço e receber o pagamento, a proprietária registra a receita no sistema, informando o serviço, o valor e a forma de pagamento. Em seguida, a aplicação valida e armazena a movimentação, atualiza automaticamente o saldo e os relatórios. Por fim, a proprietária consulta o painel de receitas, tendo acesso a informações organizadas e a um histórico financeiro.
 
 ![Processo 1 - Receitas TO-BE](./imagem/BPMN_Processo1_Receitas_TO-BE.png)
 
-#### 3.3.1.2 Detalhamento das atividades do usuário (user tasks)
+##### 3.3.1.2 Detalhamento das atividades do usuário (user tasks)
 
-**Registra receita no app (serviço, valor, forma)**
+#### Detalhamento das atividades
 
-| Campo | Tipo | Restrições | Valor default |
-| --- | --- | --- | --- |
-| Descrição | Caixa de texto | Obrigatório | |
-| Cliente | Caixa de texto | Obrigatório | |
-| Categoria | Seleção única | Obrigatório; apenas categorias do tipo receita | |
-| Data | Data | Obrigatório; formato dd-mm-aaaa | Data atual |
-| Forma de pagamento | Seleção única | Obrigatório (ex.: dinheiro, Pix, cartão de débito, cartão de crédito) | |
-| Valor recebido | Número | Obrigatório; maior que zero | |
+As atividades do usuário correspondem às ações realizadas pela proprietária dentro do processo de controle de receitas. No aplicativo proposto, foram identificadas duas atividades principais: registrar uma nova receita e consultar o painel de receitas.
 
-| Comandos | Destino | Tipo |
-| --- | --- | --- |
-| Salvar | Valida e armazena a movimentação | default |
-| Cancelar | Retorna à tela de Receitas sem salvar | cancel |
+**Atividade 1 – Registrar receita**
 
-**Consulta painel de receitas**
+Essa atividade permite que a proprietária registre os valores recebidos pelos serviços realizados. Para isso, deverá informar o nome do serviço, o valor recebido, a data e a forma de pagamento. Após confirmar o registro, o aplicativo valida e armazena automaticamente a movimentação financeira.
 
-| Campo | Tipo | Restrições | Valor default |
-| --- | --- | --- | --- |
-| Mês de consulta | Seleção única | Mês/ano disponível no sistema | Mês atual |
-| Filtro por descrição | Caixa de texto | Opcional | |
-| Data inicial | Data | Opcional; formato dd-mm-aaaa | |
-| Data final | Data | Opcional; não pode ser anterior à data inicial | |
-| Lista de receitas | Tabela | Exibe descrição, cliente, categoria, data, forma de pagamento e valor | Receitas do mês atual |
+| **Campo** | **Tipo** | **Restrições** | **Valor default** |
+|---|---|---|---|
+| Serviço realizado | Caixa de Texto | Campo obrigatório | Vazio |
+| Valor recebido | Número | Maior que zero; campo obrigatório | Vazio |
+| Data do recebimento | Data | Campo obrigatório | Data atual |
+| Forma de pagamento | Seleção única | Dinheiro, Pix ou Cartão | Vazio |
+| Observações | Área de texto | Campo opcional | Vazio |
 
-| Comandos | Destino | Tipo |
-| --- | --- | --- |
-| Filtrar | Atualiza a lista de receitas | default |
-| Nova receita | Início da atividade "Registra receita no app" | |
-| Editar | Edição da receita selecionada | |
-| Excluir | Exclusão da receita selecionada (com confirmação) | |
-| Sair / Voltar | Fim do Processo 1 | cancel |
+**Comandos**
 
-#### 3.3.1.3 Wireframes (user tasks)
+| **Comandos** | **Destino** | **Tipo** |
+|---|---|---|
+| Salvar receita | Valida e armazena a movimentação | default |
+| Cancelar | Painel de receitas | cancel |
 
-*(Inserir aqui os wireframes das telas "Nova receita" e "Painel de receitas".)*
+**Atividade 2 – Consultar painel de receitas**
 
----
+Essa atividade permite que a proprietária visualize as receitas registradas no aplicativo, acompanhe os valores recebidos e consulte o histórico financeiro. O painel apresenta as informações de forma organizada, permitindo acompanhar o saldo e os relatórios atualizados automaticamente pelo sistema.
+
+| **Campo** | **Tipo** | **Restrições** | **Valor default** |
+|---|---|---|---|
+| Período de consulta | Seleção única | Diário, semanal ou mensal | Mensal |
+| Data inicial | Data | Data válida | Primeiro dia do mês |
+| Data final | Data | Não pode ser anterior à data inicial | Data atual |
+| Total de receitas | Número | Somente visualização | Calculado pelo sistema |
+| Histórico de receitas | Tabela | Somente visualização | Registros cadastrados |
+| Forma de pagamento | Seleção única | Dinheiro, Pix ou Cartão | Todas |
+
+**Comandos**
+
+| **Comandos** | **Destino** | **Tipo** |
+|---|---|---|
+| Consultar | Exibe o painel de receitas | default |
+| Limpar filtros | Painel de receitas |  |
+| Voltar | Tela inicial do aplicativo | cancel |
+
+##### 3.3.1.3 Wireframes (user tasks)
+
+**Wireframe 1 – Registrar receita**
+
+A tela de registro de receitas deverá apresentar um formulário simples para que a proprietária consiga cadastrar os pagamentos recebidos. A tela deverá conter os seguintes elementos:
+
+- Título: Registrar receita.
+- Campo para informar o serviço realizado.
+- Campo para informar o valor recebido.
+- Campo para selecionar a data do recebimento.
+- Opções para selecionar a forma de pagamento (dinheiro, Pix ou cartão).
+- Campo opcional para observações.
+- Botão Salvar receita.
+- Botão Cancelar.
+
+**Wireframe 2 – Consultar painel de receitas**
+
+A tela do painel deverá apresentar as informações financeiras de maneira organizada e de fácil visualização. Deverá conter:
+
+- Título: Painel de receitas.
+- Exibição do total de receitas recebidas.
+- Exibição do saldo atualizado.
+- Filtro para selecionar o período de consulta.
+- Campos para selecionar a data inicial e final.
+- Tabela com o histórico das receitas registradas.
+- Informações sobre o serviço, valor, data e forma de pagamento.
+- Botão Consultar.
+- Botão Limpar filtros.
+- Botão Voltar.
+
+Essas telas têm como objetivo facilitar o controle financeiro da proprietária, diminuir os registros manuais, evitar erros nos cálculos e permitir que todas as receitas fiquem armazenadas em um único lugar.
