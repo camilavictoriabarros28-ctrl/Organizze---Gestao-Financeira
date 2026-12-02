@@ -1,77 +1,73 @@
-### 3.3.1 Processo 1 – NOME DO PROCESSO
+## 3.3 Modelagem dos processos de negócio (BPMN)
 
-_Apresente aqui uma descrição detalhada do processo, informando onde ele acontece, quem participa, início, fim, tarefas e produtos do processo._
+### 3.3.1 Processo 1 – Gerenciamento de Receitas
 
-_Em seguida, apresente o modelo do processo 1, descrito no padrão BPMN._
+O processo de gerenciamento de receitas acontece no espaço de estética, a partir do atendimento prestado a uma cliente, e tem como objetivo registrar no Organizze+ os valores recebidos pelos serviços realizados.
 
-##### 3.3.1.1 Modelagem BPMN
+**Participantes:**
 
-![Exemplo de um Modelo BPMN do PROCESSO 1](../images/process.png "Modelo BPMN do Processo 1.")
+- **Cliente:** solicita o atendimento e efetua o pagamento.
+- **Proprietária:** agenda e realiza o atendimento, registra a receita no sistema e consulta o painel de receitas.
+- **Aplicação (Organizze+):** valida e armazena a movimentação e atualiza saldo e relatórios automaticamente.
 
-##### 3.3.1.2 Detalhamento das atividades do usuário (user tasks)
+**Início:** a cliente solicita um atendimento.
 
-#### Detalhamento das atividades
+**Fim:** receita controlada e com histórico disponível para consulta.
 
-_Descreva aqui cada uma das propriedades das atividades do processo 1._ 
-_Devem estar relacionadas com o modelo de processo apresentado anteriormente._
+**Tarefas:** agendar o atendimento, realizar o serviço, efetuar o pagamento, registrar a receita no app (serviço, valor e forma de pagamento), validar e armazenar a movimentação, atualizar saldo e relatórios e consultar o painel de receitas.
 
-_Os tipos de dados a serem utilizados são:_
+**Produtos do processo:** receita registrada no banco de dados, saldo atualizado e relatórios financeiros atualizados.
 
-_* **Área de texto** - campo texto de múltiplas linhas_
+No cenário **AS-IS**, os recebimentos eram anotados de forma separada, sem integração com saldo ou relatórios, o que dificultava saber o quanto havia sido recebido. No cenário **TO-BE**, as atividades destacadas em verde passam a ser realizadas no Organizze+, tornando o controle automático e o histórico consultável.
 
-_* **Caixa de texto** - campo texto de uma linha_
+#### 3.3.1.1 Modelagem BPMN
 
-_* **Número** - campo numérico_
+**AS-IS**
 
-_* **Data** - campo do tipo data (dd-mm-aaaa)_
+![Processo 1 - Receitas AS-IS](./imagem/BPMN_Processo1_Receitas_AS-IS.png)
 
-_* **Hora** - campo do tipo hora (hh:mm:ss)_
+**TO-BE**
 
-_* **Data e Hora** - campo do tipo data e hora (dd-mm-aaaa, hh:mm:ss)_
+![Processo 1 - Receitas TO-BE](./imagem/BPMN_Processo1_Receitas_TO-BE.png)
 
-_* **Imagem** - campo contendo uma imagem_
+#### 3.3.1.2 Detalhamento das atividades do usuário (user tasks)
 
-_* **Seleção única** - campo com várias opções de valores que são mutuamente exclusivas (tradicional radio button ou combobox)_
+**Registra receita no app (serviço, valor, forma)**
 
-_* **Seleção múltipla** - campo com várias opções que podem ser selecionadas mutuamente (tradicional checkbox ou listbox)_
+| Campo | Tipo | Restrições | Valor default |
+| --- | --- | --- | --- |
+| Descrição | Caixa de texto | Obrigatório | |
+| Cliente | Caixa de texto | Obrigatório | |
+| Categoria | Seleção única | Obrigatório; apenas categorias do tipo receita | |
+| Data | Data | Obrigatório; formato dd-mm-aaaa | Data atual |
+| Forma de pagamento | Seleção única | Obrigatório (ex.: dinheiro, Pix, cartão de débito, cartão de crédito) | |
+| Valor recebido | Número | Obrigatório; maior que zero | |
 
-_* **Arquivo** - campo de upload de documento_
+| Comandos | Destino | Tipo |
+| --- | --- | --- |
+| Salvar | Valida e armazena a movimentação | default |
+| Cancelar | Retorna à tela de Receitas sem salvar | cancel |
 
-_* **Link** - campo que armazena uma URL_
+**Consulta painel de receitas**
 
-_* **Tabela** - campo formado por uma matriz de valores_
+| Campo | Tipo | Restrições | Valor default |
+| --- | --- | --- | --- |
+| Mês de consulta | Seleção única | Mês/ano disponível no sistema | Mês atual |
+| Filtro por descrição | Caixa de texto | Opcional | |
+| Data inicial | Data | Opcional; formato dd-mm-aaaa | |
+| Data final | Data | Opcional; não pode ser anterior à data inicial | |
+| Lista de receitas | Tabela | Exibe descrição, cliente, categoria, data, forma de pagamento e valor | Receitas do mês atual |
 
+| Comandos | Destino | Tipo |
+| --- | --- | --- |
+| Filtrar | Atualiza a lista de receitas | default |
+| Nova receita | Início da atividade "Registra receita no app" | |
+| Editar | Edição da receita selecionada | |
+| Excluir | Exclusão da receita selecionada (com confirmação) | |
+| Sair / Voltar | Fim do Processo 1 | cancel |
 
-**Nome da atividade 1**
+#### 3.3.1.3 Wireframes (user tasks)
 
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-| ***Exemplo:***  |                  |                |                   |
-| login           | Caixa de Texto   | formato de e-mail |                |
-| senha           | Caixa de Texto   | mínimo de 8 caracteres |           |
+*(Inserir aqui os wireframes das telas "Nova receita" e "Painel de receitas".)*
 
-| **Comandos**         |  **Destino**                   | **Tipo** |
-| ---                  | ---                            | ---               |
-| [Nome do botão/link] | Atividade/processo de destino  | (default/cancel/  ) |
-| ***Exemplo:***       |                                |                   |
-| entrar               | Fim do Processo 1              | default           |
-| cadastrar            | Início do proceso de cadastro  |                   |
-
-
-**Nome da atividade 2**
-
-| **Campo**       | **Tipo**         | **Restrições** | **Valor default** |
-| ---             | ---              | ---            | ---               |
-| [Nome do campo] | [tipo de dados]  |                |                   |
-|                 |                  |                |                   |
-
-| **Comandos**         |  **Destino**                   | **Tipo**          |
-| ---                  | ---                            | ---               |
-| [Nome do botão/link] | Atividade/processo de destino  | (default/cancel/  ) |
-|                      |                                |                   |
-
-##### 3.3.1.3 Wireframes (user tasks) 
-
-
-
+---
