@@ -94,6 +94,8 @@ A tela de registro de receitas deverá apresentar um formulário simples para qu
 - Botão Salvar receita.
 - Botão Cancelar.
 
+![CAD-RECEITA](../imagem/CAD_RECEITAS.png)
+
 **Wireframe 2 – Consultar painel de receitas**
 
 A tela do painel deverá apresentar as informações financeiras de maneira organizada e de fácil visualização. Deverá conter:
@@ -108,5 +110,7 @@ A tela do painel deverá apresentar as informações financeiras de maneira orga
 - Botão Consultar.
 - Botão Limpar filtros.
 - Botão Voltar.
+
+![PAINEL-RECEITA](../imagem/TELA_RECEITAS.png)
 
 Essas telas têm como objetivo facilitar o controle financeiro da proprietária, diminuir os registros manuais, evitar erros nos cálculos e permitir que todas as receitas fiquem armazenadas em um único lugar.
