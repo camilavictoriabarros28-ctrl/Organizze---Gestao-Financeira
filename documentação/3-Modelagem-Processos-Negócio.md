@@ -117,7 +117,7 @@ O fluxo geral de utilização pode ser representado pelas seguintes etapas:
 ## 3.10 Processo2 - AS IS e TO BE
 
 ![Processo 1-ASIS](imagem/BPMN_Processo2_Despesas_AS-IS.png)
-![Processo 1-ASIS](imagem/BPMN_Processo2_Despesas_AS-IS.png)
+![Processo 1-ASIS](imagem/BPMN_Processo2_Despesas_TO-BE.png)
 
 ## 3.11 Considerações finais
 
